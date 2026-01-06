@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First HTML</title>
+    <script src="script.js"></script>
+    <style>
+        tr {
+            height: 50px;
+        }
+        td {
+            width: 150px;
+        }
+        span {
+            color: red;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 20px;
+        }
+        input {
+            border-style: ridge;
+            border-color: blueviolet;
+            border-width: 5px;
+            color: blue;
+            font-family:'Courier New', Courier, monospace;
+            font-size: 20px;
+            background-color: white;
+            padding: 5px;
+        }
+        input:hover {
+            border-color: red;
+            color: black;
+        }
+        input[type="button"] {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <div style="width:800px; height:600px; background-image: url(./images/RecentBest.jpg);" id="my-background">
+            <table border="0">
+                <tr>
+                    <td>
+                        <span>Enter your login:</span>
+                    </td>
+                    <td>
+                        <input type="text" maxlength="10" id="login" />
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <span>Enter your password:</span>
+                    </td>
+                    <td>
+                        <input type="password" maxlength="10" id="password" />
+                    </td>
+                </tr>
+            </table>
+            <input type="button" value="Enter" onclick="func()" />
+        </div>
+    </center>
+</body>
+
+</html>

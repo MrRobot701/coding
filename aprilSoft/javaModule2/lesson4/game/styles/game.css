@@ -1,0 +1,51 @@
+html,body, div {
+    margin: 0px;
+    padding: 0px;
+    vertical-align: top;
+    border: none;
+}
+
+html, body {
+    width: 800px;
+    height: 600px;
+    text-align: left;
+    background-color: powderblue;
+}
+
+#my-background {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    width: 150px;
+    height: 50px;
+    font-size: 30px;
+    color: red;
+}
+
+img {
+    position: absolute;
+}
+
+#car0, #car1, #car2, #car3, #car4 {
+    left: 680px;
+}
+
+#car0 {
+    top: 50px;
+}
+
+#car1 {
+    top: 150px;
+}
+
+#car2 {
+    top: 250px;
+}
+
+#car3 {
+    top: 350px;
+}
+
+#car4 {
+    top: 450px;
+}

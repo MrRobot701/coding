@@ -1,0 +1,15 @@
+tacos\Ingredient$Type.class
+tacos\data\impl\JdbcTacoRepository.class
+tacos\Taco.class
+tacos\data\api\IngredientRepository.class
+tacos\data\api\TacoRepository.class
+tacos\data\impl\JdbcIngredientRepository.class
+tacos\IngredientByIdConverter.class
+tacos\Ingredient.class
+tacos\Order.class
+tacos\config\WebConfig.class
+tacos\TacoCloudApplication.class
+tacos\data\api\OrderRepository.class
+tacos\data\impl\JdbcOrderRepository.class
+tacos\web\DesignTacoController.class
+tacos\web\OrderController.class

@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": [
+        "%CATALINA_HOME%/lib/servlet-api.jar",
+        "./src"
+    ],
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\coding\\tomcat\\apache-tomcat-10.0.6\\lib\\servlet-api.jar"
+    ]
+}
